@@ -13,12 +13,16 @@
 - 도구·정보 제공 범위: 전국
 
 ## 하는 일
-- 상가·건물 매매와 임대 중개
-- 건물 관리
+- 건물(꼬마빌딩·상가주택·근생) 매매 중개와 수익률·대출·세금 분석
+- 건물 관리: 임대관리, 소방 점검, 청소, 전기·승강기, 공실 관리
+- 상가 임대·매매 중개, 창업 입지 상담
+- 용도변경·증축 가능성 검토 (건축물대장·용도지역·조례 대조, A4 한 장)
+- 주택 매매·전세 중개
 - 전세 위험 사전 진단 (무료 도구)
 
 ## 링크
 - 홈페이지: https://bunfyk-2gigwy-wywwux.github.io/gyeyang/
+- 건물 점검 1장 신청: https://hongskier-101003.waveon.me
 - 전세 위험 진단기: https://sajeon-jindan.streamlit.app
 - 네이버 지도: https://map.naver.com/p/entry/place/71398269
 - 유튜브 데이터부동산연구소: https://www.youtube.com/@databudongsan
