@@ -529,6 +529,21 @@
     .js .fade-up { opacity: 1; transform: none; transition: none; }
   }
 </style>
+<!-- Microsoft Clarity -->
+<script type="text/javascript">
+(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","zmhuj0gnj1");
+</script>
+<script>
+document.addEventListener('click',function(e){
+  var a=e.target.closest('a[href]'); if(!a||typeof window.clarity!=='function') return;
+  var h=a.getAttribute('href'), n=null;
+  if(h.indexOf('tel:')===0) n='click_tel';
+  else if(h.indexOf('waveon.me')>-1) n='click_waveon';
+  else if(h.indexOf('streamlit.app')>-1) n='click_diagnosis';
+  else if(h.indexOf('map.naver.com')>-1) n='click_map';
+  if(n) window.clarity('event',n);
+});
+</script>
 </head>
 <body>
 
