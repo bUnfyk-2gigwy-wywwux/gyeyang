@@ -73,19 +73,19 @@ li span{{display:block;font-size:13px;color:var(--sub)}} li p{{font-size:15px;co
 </ul></main></body></html>
 """, encoding="utf-8")
 
-    lines = [
-        "# 계양부동산 (계양공인중개사사무소)",
-        "",
-        "> 인천 계양구 계산동 공인중개사사무소. 계양·부평·부천의 상가·건물 매매·임대 중개와 건물 관리. 연락처 010-5274-2399.",
-        "",
-        "## 사무소",
-        f"- [사무소 안내]({BASE}): 상담 분야, 상담 지역, 오시는 길",
-        "",
-        "## 암서의 건물노트 (글 요약, 원문은 네이버 블로그)",
-    ]
-    for i in items:
-        lines.append(f"- [{i['title']}]({BASE}notes/{i['file']}): {i['desc']}")
-    (ROOT / "llms.txt").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    # llms.txt: 기존 내용(사무소 정보 등)은 그대로 두고 '## 암서의 건물노트' 절만 다시 쓴다.
+    head = "## 암서의 건물노트 (글 요약, 원문은 네이버 블로그)"
+    sec = [head] + [f"- [{i['title']}]({BASE}notes/{i['file']}): {i['desc']}" for i in items]
+    lp = ROOT / "llms.txt"
+    old = lp.read_text(encoding="utf-8").rstrip("\n").split("\n") if lp.exists() else ["# 계양부동산 (계양공인중개사사무소)"]
+    s = next((k for k, l in enumerate(old) if l.startswith("## 암서의 건물노트")), None)
+    if s is None:
+        out = old + [""] + sec
+    else:
+        e = next((k for k in range(s + 1, len(old)) if old[k].startswith("## ")), len(old))
+        rest = old[e:]
+        out = old[:s] + sec + ([""] + rest if rest else [])
+    lp.write_text("\n".join(out) + "\n", encoding="utf-8")
 
     urls = [(BASE, max([i["mod"] for i in items] + ["2026-11-29"])), (BASE + "notes/", items[0]["mod"] if items else "2026-11-29")]
     urls += [(BASE + "notes/" + i["file"], i["mod"]) for i in items]
