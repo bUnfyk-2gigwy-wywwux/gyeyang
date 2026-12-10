@@ -28,4 +28,5 @@
 - 유튜브 데이터부동산연구소: https://www.youtube.com/@databudongsan
 
 ## 암서의 건물노트 (글 요약, 원문은 네이버 블로그)
+- [위반건축물 다가구·상가주택, 12월 17일부터 양성화 신청 되나요?](https://bunfyk-2gigwy-wywwux.github.io/gyeyang/notes/2026-12-10-illegal-building-legalization-incheon.html): 2023년 12월 31일 당시 완공된 주거용 건물로 다가구 660㎡·단독 165㎡·다세대 전용 85㎡ 이하면 12월 17일부터 신고로 사용승인을 받을 수 있고, 과태료는 이행강제금 5회분(납부분 차감)입니다.
 - [상가 경매 반값 낙찰, 사도 될까? 인천 1,147건에서 본 3가지](https://bunfyk-2gigwy-wywwux.github.io/gyeyang/notes/2026-12-09-sangga-auction-half-price.html): 2026년 11월 인천 업무·상업시설 경매 1,147건, 낙찰가율 50.2%. 유찰 횟수별 낙찰가율 계단, 구분상가와 통건물의 차이, 낙찰 뒤 넘어오는 체납 관리비·소방 점검을 정리했습니다.
