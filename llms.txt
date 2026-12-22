@@ -28,6 +28,7 @@
 - 유튜브 데이터부동산연구소: https://www.youtube.com/@databudongsan
 
 ## 암서의 건물노트 (글 요약, 원문은 네이버 블로그)
+- [상가 명도 절차 기간, 계양 상가건물주는 언제 인도가 끝났다고 보나요?](https://bunfyk-2gigwy-wywwux.github.io/gyeyang/notes/2026-12-22-sangga-myeongdo-key-handover.html): 짐을 다 뺐어도 열쇠·비밀번호를 넘기지 않았다면 인도가 끝났다고 단정할 수 없습니다. 기준은 사실상 지배(민법 제192조)이고, 보증금 반환 제공 전엔 불법점유로 보기 어렵습니다(대법원 2017다224630).
 - [임차인 가게에 불나면 건물주도 처벌받나요?](https://bunfyk-2gigwy-wywwux.github.io/gyeyang/notes/2026-12-17-landlord-fire-wiring-liability.html): 받을 수 있습니다. 부천 호텔 화재 결심공판(2026-12-16)에서 건물주에게 징역 5년이 구형됐고, 적시된 사유는 에어컨 교체 때 기존 전선을 그대로 쓴 점이었습니다.
 - [위반건축물 양성화 신고, 상가주택도 되나요?](https://bunfyk-2gigwy-wywwux.github.io/gyeyang/notes/2026-12-16-sangga-house-legalization.html): 연면적 50% 이상을 주거로 쓰고 2023년 12월 31일까지 완공된 상가주택은 2026년 12월 17일~2028년 6월 16일 양성화 신고 대상이 될 수 있습니다.
 - [꼬마빌딩 대출금리 오르면 월세 올려 이자 낼 수 있나요?](https://bunfyk-2gigwy-wywwux.github.io/gyeyang/notes/2026-12-15-kkoma-building-rate-rent-cap.html): 기준금리 연 3.25%로 대출 10억 원 이자가 월 62만 원 늘 수 있지만, 상가 월세는 한 번에 5%까지만 올릴 수 있고 1년 안에는 다시 올릴 수 없다. 계양·부평·부천은 환산보증금 6억 9천만 원 이하 점포가 대상이다.
