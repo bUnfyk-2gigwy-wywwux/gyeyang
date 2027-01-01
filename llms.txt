@@ -28,6 +28,7 @@
 - 유튜브 데이터부동산연구소: https://www.youtube.com/@databudongsan
 
 ## 암서의 건물노트 (글 요약, 원문은 네이버 블로그)
+- [인천 상가 기준시가 1.91% 하락, 내 상가 증여세도 줄어드나요?](https://bunfyk-2gigwy-wywwux.github.io/gyeyang/notes/2027-01-01-incheon-sangga-standard-price.html): 2027년 인천 상업용 건물 기준시가는 1.91% 내렸지만, 고시 대상은 3,000㎡ 이상·100호 이상 구분상가입니다. 계양·부평 꼬마빌딩은 개별공시지가와 ㎡당 89만원 건물 계산방법으로 따로 평가합니다.
 - [계양 꼬마빌딩 승강기 점검 안 하면? 작전동 홈플러스가 멈춘 이유](https://bunfyk-2gigwy-wywwux.github.io/gyeyang/notes/2026-12-31-kkoma-building-elevator-self-inspection.html): 승강기가 있는 건물은 월 1회 이상 자체점검을 하고 결과를 10일 안에 입력해야 합니다. 안전검사를 받지 않은 승강기는 운행할 수 없고, 자체점검을 빠뜨리면 1차 과태료 100만원입니다.
 - [건물 매입 전 확인할 것, 계양·부평 꼬마빌딩 월세로 이자 내고 남을까요?](https://bunfyk-2gigwy-wywwux.github.io/gyeyang/notes/2026-12-30-kkoma-building-loan-reverse-leverage.html): 수익률 3% 꼬마빌딩도 공실·운영비 2,000만원을 빼고 대출 30억원을 연 4.5%로 쓰면 연 500만원 적자입니다. 매입 전 순수익 ÷ 금리로 감당할 대출액부터 계산해야 합니다.
 - [계양 꼬마빌딩 양도세, 잔금 1월로 미루면 2,952만원 줄까?](https://bunfyk-2gigwy-wywwux.github.io/gyeyang/notes/2026-12-28-kkoma-building-tax-closing-date.html): 같은 해 두 번 팔면 양도소득을 합산해 누진세율을 매깁니다. 상가 4억·꼬마빌딩 2억 사례는 해를 나누면 지방소득세까지 2,952만4천원 차이지만, 잔금 전 등기하면 등기접수일이 양도일이라 잔금·등기가 모두 새해여야 합니다.
